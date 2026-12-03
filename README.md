@@ -4,7 +4,7 @@
 
 My work spans risk programs at Amazon and global supply chain leadership.
 
-I use Claude Code, Antigravity and Codex to build software. I define the problems and requirements, direct implementation, and check whether the results meet those requirements.
+I define the problems and requirements, direct implementation, and check whether the results meet those requirements.
 
 ## Selected work
 
@@ -24,7 +24,7 @@ I've trained most of my life, but a rough year or so pulled me off my normal rou
 
 YourSet Insights brings those signals into one view, built for a quick glance with the evidence underneath when I want to dig in. It shows what the data can support and leaves missing records as gaps. The public demo uses synthetic data.
 
-Start with the [walkthrough](https://github.com/pkkeable/yourset-insights-demo#a-short-walkthrough), then explore the [engineering findings](https://github.com/pkkeable/yourset-insights-demo/blob/main/ENGINEERING.md) and [tested capabilities and limits](https://github.com/pkkeable/yourset-insights-demo/blob/main/docs/CAPABILITIES.md).
+[Try the demo](https://yourset-insights-demo.vercel.app/), then read the [walkthrough](https://github.com/pkkeable/yourset-insights-demo#a-short-walkthrough), [engineering findings](https://github.com/pkkeable/yourset-insights-demo/blob/main/ENGINEERING.md) and [tested capabilities and limits](https://github.com/pkkeable/yourset-insights-demo/blob/main/docs/CAPABILITIES.md).
 
 ### [Velum](https://github.com/pkkeable/Velum)
 
