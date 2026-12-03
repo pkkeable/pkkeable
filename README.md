@@ -20,15 +20,17 @@ Start with the [case study](https://www.yourset.fit/demo/case-study), then [try 
 
 ### [YourSet Insights](https://github.com/pkkeable/yourset-insights-demo)
 
-A decision-support dashboard for interpreting conflicting health and training signals. It connects observations to an assessment, records the user's decision, and preserves the original evidence for later review. The public demonstration uses synthetic data.
+I've trained most of my life, but a rough year or so pulled me off my normal routine. Getting back meant losing fat while building muscle, without running down the energy I need for my family. My weight, lifts and food logs lived in different apps. Is strength holding as my weight drops? When weight stalls, does that line up with calories, activity or both? Are my lifts still trending up?
+
+YourSet Insights brings those signals into one view, built for a quick glance with the evidence underneath when I want to dig in. It shows what the data can support and leaves missing records as gaps. The public demo uses synthetic data.
 
 Start with the [walkthrough](https://github.com/pkkeable/yourset-insights-demo#a-short-walkthrough), then explore the [engineering findings](https://github.com/pkkeable/yourset-insights-demo/blob/main/ENGINEERING.md) and [tested capabilities and limits](https://github.com/pkkeable/yourset-insights-demo/blob/main/docs/CAPABILITIES.md).
 
 ### [Velum](https://github.com/pkkeable/Velum)
 
-A privacy-request workflow that runs locally, with individual request review, simulated execution, dated history, and encrypted backup and recovery. The preview uses fictional data and a local fake provider, making the behavior inspectable without claiming live removals.
+A data-removal service ad came on while my son was watching TV, and it was the first time I thought, "I could build that." Getting your details off data-broker sites is risk management at its core. I didn't want another company holding my personal information to manage its removal. I wanted something that ran locally and let me see each request end to end.
 
-I set the product direction, privacy boundaries for local execution, acceptance criteria and release decisions. I used Claude Code and Codex for implementation, testing and review.
+Velum prepares each request, shows what information it will disclose and to whom, and keeps a dated history of approved requests. I chose fictional data and a simulated sender for this release so people could inspect the work without presenting an unverified service as ready to trust. It does not demonstrate live removals.
 
 Start with the [case study](https://github.com/pkkeable/Velum/blob/main/docs/CASE_STUDY.md), try the [fictional demo](https://github.com/pkkeable/Velum/tree/v0.5.2#try-the-fictional-demo), or inspect the [release and acceptance evidence](https://github.com/pkkeable/Velum/releases/tag/v0.5.2).
 
@@ -39,7 +41,3 @@ We were planning new landscaping for my dad's backyard, so I built a version we 
 It uses three.js to render the yard from one JSON file and runs well on integrated graphics. The public version uses a made-up sample yard.
 
 [Try the demo](https://pkkeable.github.io/yard-world/) or read [how it was built](https://github.com/pkkeable/yard-world/blob/main/docs/HOW-IT-WAS-BUILT.md).
-
-## How I approach the work
-
-I make assumptions explicit, distinguish missing evidence from negative evidence, and require verification of how a system behaves when inputs are incomplete or a workflow fails. For features that use AI, I define what it can propose, how those proposals are checked, and where a person retains the decision.
