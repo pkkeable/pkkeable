@@ -32,7 +32,7 @@ A data-removal service ad came on while my son was watching TV, and it was the f
 
 Velum prepares each request, shows what information it will disclose and to whom, and keeps a dated history of approved requests. I chose fictional data and a simulated sender for this release so people could inspect the work without presenting an unverified service as ready to trust. It does not demonstrate live removals.
 
-Start with the [case study](https://github.com/pkkeable/Velum/blob/main/docs/CASE_STUDY.md), try the [fictional demo](https://github.com/pkkeable/Velum/tree/v0.5.2#try-the-fictional-demo), or inspect the [release and acceptance evidence](https://github.com/pkkeable/Velum/releases/tag/v0.5.2).
+Start with the [case study](https://github.com/pkkeable/Velum/blob/main/docs/CASE_STUDY.md), try the [fictional demo](https://github.com/pkkeable/Velum/tree/v0.5.3#try-the-fictional-demo), or inspect the [release and acceptance evidence](https://github.com/pkkeable/Velum/releases/tag/v0.5.3).
 
 ### [Yard world](https://github.com/pkkeable/yard-world)
 
